@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Rust build outputs
+# Ignore Cargo build directories for all crates in this repo
+**/target/
+
+# Generated artifacts
+*.wasm
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Misc
+*~
